@@ -47,7 +47,6 @@ No,Tanggal,Perihal,Debit,Kredit,Status,Keterangan
 46.0,2026-02-05,Uang cangkang Feb,980000.0,0.0,Close,
 47.0,2026-06-04,Uang cangkang Juni 2026,1052000.0,0.0,Close,
 48.0,2026-08-05,Uang cangkang Aug 2026,319000.0,0.0,Close,
-50.0,2026-09-29,Lunas KAS bg kting,500000.0,0.0,Close,Lunas
-52.0,2026-10-26,Lunas KAS Crips Ridho,0.0,0.0,Close,Lunas
-,,,,,,
+50.0,2026-09-29,Lunas KAS bg kting,0.0,0.0,Close,Lunas
+52.0,2026-10-26,Lunas KAS Crips Ridho,1500000.0,0.0,Close,Lunas
 53.0,2026-10-14,Pinjaman Member Crips Ridho,0.0,1500000.0,Close,Pinjaman Member
